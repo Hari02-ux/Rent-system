@@ -1,0 +1,13 @@
+/frontend/node_modules/
+/backend/target/
+/apache-maven-3.9.9/
+/.vscode/
+/node_modules/
+/target/
+/dist/
+/build/
+.DS_Store
+*.log
+*.tmp
+*.bak
+.idea/

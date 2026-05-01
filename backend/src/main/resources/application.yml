@@ -1,0 +1,31 @@
+server:
+  port: 8080
+  forward-headers-strategy: framework
+  error:
+    include-message: never
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/trustrent;DB_CLOSE_DELAY=-1;AUTO_SERVER=TRUE
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+        envers:
+          audit_table_suffix: _aud
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+app:
+  security:
+    jwt-secret: VGhpc0lzQVN1ZmZpY2llbnRseUxvbmdEZW1vU2VjcmV0S2V5Rm9ySldU
+    jwt-expiration-ms: 86400000
